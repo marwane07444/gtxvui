@@ -1,0 +1,6 @@
+{
+  "name": "PlayStation 5 GTA VI Giveaway Landing Page",
+  "description": "Sweepstakes landing page for PlayStation 5 with GTA VI",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
